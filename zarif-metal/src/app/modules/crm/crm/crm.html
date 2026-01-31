@@ -1,0 +1,376 @@
+<div class="theme-crm bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 overflow-hidden flex h-screen w-full flex-col">
+    <!-- Top Navigation -->
+    <header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-b-[#233648] bg-[#111a22] px-6 py-3 shrink-0 z-20">
+        <div class="flex items-center gap-8">
+            <div class="flex items-center gap-3 text-white">
+                <div class="size-8 flex items-center justify-center text-primary">
+                    <span class="material-symbols-outlined filled text-3xl">hexagon</span>
+                </div>
+                <h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">ZarifMetal CRM</h2>
+            </div>
+            <label class="hidden md:flex flex-col min-w-40 !h-10 max-w-64">
+                <div class="flex w-full flex-1 items-stretch rounded-lg h-full">
+                    <div class="text-[#92adc9] flex border-none bg-[#233648] items-center justify-center pl-4 rounded-l-lg border-r-0">
+                        <span class="material-symbols-outlined text-[20px]">search</span>
+                    </div>
+                    <input class="form-input flex w-full min-w-0 flex-1 resize-none overflow-hidden rounded-lg text-white focus:outline-0 focus:ring-0 border-none bg-[#233648] focus:border-none h-full placeholder:text-[#92adc9] px-4 rounded-l-none border-l-0 pl-2 text-sm font-normal leading-normal" placeholder="Müşteri ara..." value=""/>
+                </div>
+            </label>
+        </div>
+        <div class="flex flex-1 justify-end gap-6 items-center">
+            <div class="flex gap-2">
+                <button class="flex size-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-[#233648] text-white transition hover:bg-[#2f455a]">
+                    <span class="material-symbols-outlined">notifications</span>
+                </button>
+                <button class="flex size-10 cursor-pointer items-center justify-center overflow-hidden rounded-lg bg-[#233648] text-white transition hover:bg-[#2f455a]">
+                    <span class="material-symbols-outlined">settings</span>
+                </button>
+            </div>
+            <div class="flex items-center gap-3 pl-4 border-l border-[#233648]">
+                <div class="text-right hidden sm:block">
+                    <p class="text-xs font-bold text-white">Alex Morgan</p>
+                    <p class="text-[10px] text-[#92adc9]">Satış Müdürü</p>
+                </div>
+                <div class="bg-center bg-no-repeat aspect-square bg-cover rounded-full size-9 border border-[#233648]" data-alt="User profile avatar" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCN2jQv3-mDl20Ah46xj4hf_A4cyuFq2-qPbEDBQYtXDzGIEJQMYkqDHlTft6fxQ00bX91ppfIyyVxADobzWsbT5g7CN3RBIbZILGWqEc5IB5zTm0ozEu-ockKXKCHVujwJ-guEtYrF-pLi3OMkB1WTLC9s6OxQ_aX4UIrztc1uCk68-mF6SnfDlBPGyJd-dKPHUHFxUKEXEBfUbErnnxPAG-9FPC4DjPBOtb19H69O4-ifiUptTd7KRKOv0xLdqaagppSX1rDozrax");'></div>
+            </div>
+        </div>
+    </header>
+    <div class="flex flex-1 overflow-hidden">
+        <!-- Side Navigation -->
+        <aside class="hidden w-64 flex-col justify-between bg-[#111a22] border-r border-[#233648] p-4 lg:flex overflow-y-auto shrink-0">
+            <div class="flex flex-col gap-4">
+                <div class="flex flex-col gap-1">
+                    <p class="px-3 text-xs font-bold text-[#92adc9] uppercase tracking-wider mb-2">Menü</p>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#92adc9] hover:bg-[#233648] hover:text-white transition" href="#">
+                        <span class="material-symbols-outlined">dashboard</span>
+                        <p class="text-sm font-medium leading-normal">Gösterge Paneli</p>
+                    </a>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg bg-primary/10 text-primary border border-primary/20" href="#">
+                        <span class="material-symbols-outlined filled">group</span>
+                        <p class="text-sm font-medium leading-normal">Müşteriler</p>
+                    </a>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#92adc9] hover:bg-[#233648] hover:text-white transition" href="#">
+                        <span class="material-symbols-outlined">description</span>
+                        <p class="text-sm font-medium leading-normal">Teklifler</p>
+                    </a>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#92adc9] hover:bg-[#233648] hover:text-white transition" href="#">
+                        <span class="material-symbols-outlined">receipt_long</span>
+                        <p class="text-sm font-medium leading-normal">Faturalar</p>
+                    </a>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#92adc9] hover:bg-[#233648] hover:text-white transition" href="#">
+                        <span class="material-symbols-outlined">inventory_2</span>
+                        <p class="text-sm font-medium leading-normal">Envanter</p>
+                    </a>
+                    <a class="flex items-center gap-3 px-3 py-2 rounded-lg text-[#92adc9] hover:bg-[#233648] hover:text-white transition" href="#">
+                        <span class="material-symbols-outlined">precision_manufacturing</span>
+                        <p class="text-sm font-medium leading-normal">Üretim</p>
+                    </a>
+                </div>
+            </div>
+            <div class="mt-auto p-4 rounded-xl bg-gradient-to-br from-[#233648] to-[#1a2836]">
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="bg-primary/20 p-2 rounded-lg text-primary">
+                        <span class="material-symbols-outlined text-xl">support_agent</span>
+                    </div>
+                    <div>
+                        <p class="text-white text-sm font-bold">Destek</p>
+                        <p class="text-[#92adc9] text-xs">Yardıma mı ihtiyacınız var?</p>
+                    </div>
+                </div>
+                <button class="w-full py-2 bg-[#111a22] hover:bg-[#16222d] text-white text-xs font-medium rounded border border-[#344c63] transition">
+                    BT ile İletişime Geçin
+                </button>
+            </div>
+        </aside>
+        <!-- Main Content -->
+        <main class="flex-1 overflow-y-auto bg-background-light dark:bg-background-dark p-4 md:p-6 lg:p-8">
+            <div class="max-w-[1400px] mx-auto flex flex-col gap-6">
+                <!-- Breadcrumbs & Heading -->
+                <div class="flex flex-col gap-4">
+                    <div class="flex items-center gap-2 text-sm">
+                        <a class="text-[#92adc9] hover:text-white transition" href="#">Müşteriler</a>
+                        <span class="text-[#92adc9] material-symbols-outlined text-base">chevron_right</span>
+                        <span class="text-white font-medium">Acme İnşaat Ltd.</span>
+                    </div>
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 border-b border-[#233648] pb-6">
+                        <div class="flex flex-col gap-2">
+                            <div class="flex items-center gap-3">
+                                <h1 class="text-white text-3xl font-bold tracking-tight">Acme İnşaat Ltd.</h1>
+                                <span class="bg-green-500/10 text-green-500 border border-green-500/20 px-2 py-0.5 rounded text-xs font-bold uppercase">Aktif</span>
+                            </div>
+                            <div class="flex flex-wrap gap-4 items-center text-[#92adc9] text-sm">
+                                <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">badge</span> Kimlik: ZM-8921</span>
+                                <span class="w-1 h-1 rounded-full bg-[#92adc9]"></span>
+                                <span class="flex items-center gap-1"><span class="material-symbols-outlined text-[18px]">domain</span> Endüstriyel Sektör</span>
+                                <span class="w-1 h-1 rounded-full bg-[#92adc9]"></span>
+                                <span class="flex items-center gap-1 text-amber-400"><span class="material-symbols-outlined filled text-[18px]">star</span> Altın Ortak</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <button class="h-9 px-4 rounded-lg bg-[#233648] hover:bg-[#2f455a] text-white text-sm font-medium transition flex items-center gap-2 border border-transparent hover:border-[#4b6076]">
+                                <span class="material-symbols-outlined text-[18px]">edit</span> Düzenle
+                            </button>
+                            <button class="h-9 px-4 rounded-lg bg-[#233648] hover:bg-[#2f455a] text-white text-sm font-medium transition flex items-center gap-2 border border-transparent hover:border-[#4b6076]">
+                                <span class="material-symbols-outlined text-[18px]">call</span> Çağrı Kaydı
+                            </button>
+                            <button class="h-9 px-4 rounded-lg bg-primary hover:bg-blue-600 text-white text-sm font-bold shadow-lg shadow-blue-900/20 transition flex items-center gap-2">
+                                <span class="material-symbols-outlined text-[18px]">add</span> Yeni Teklif
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Dashboard Grid -->
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+                    <!-- Left Column: Identity & Contact (3 cols) -->
+                    <div class="lg:col-span-3 flex flex-col gap-6">
+                        <!-- Main Card -->
+                        <div class="bg-[#233648] rounded-xl p-5 border border-[#344c63] flex flex-col gap-6">
+                            <div class="flex flex-col items-center text-center gap-3 pb-4 border-b border-[#344c63]">
+                                <div class="size-20 rounded-full bg-white p-1">
+                                    <div class="w-full h-full rounded-full bg-contain bg-center bg-no-repeat" data-alt="Company Logo Acme" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCE3BQ8yHgWpJjJ5OZAYFqoUb0Mhx4C6c90Eh3nRVRQhhya72uy599U1l_NTUUaXpu-VJPlAkSL5i6X6DirpdSRVkWXi44BNK2Dt6A5ygC9999ZkJkjYWNJjXoeyLCQjbdhMVZG9OBe74b669Uw90eGcR_lGpJ164GtFfkBzH7SM6YHOQeAnOCHdyw5uWKYwp3s1kHfxnzxP8hSVkvG3mE49uU18mPP9oroEiWxzJPvsbIpMCecnFatu3GUYual-ZWMH5NA2FGsVK-p");'></div>
+                                </div>
+                                <div>
+                                    <p class="text-white font-bold text-lg">Acme İnşaat</p>
+                                    <p class="text-[#92adc9] text-xs">Ekim 2021'den beri</p>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <div class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-[#92adc9] shrink-0 mt-0.5 text-[20px]">phone</span>
+                                    <div>
+                                        <p class="text-[#92adc9] text-xs font-medium uppercase">Telefon</p>
+                                        <p class="text-white text-sm hover:text-primary cursor-pointer transition">+1 (555) 123-4567</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-[#92adc9] shrink-0 mt-0.5 text-[20px]">mail</span>
+                                    <div>
+                                        <p class="text-[#92adc9] text-xs font-medium uppercase">E-posta</p>
+                                        <p class="text-white text-sm hover:text-primary cursor-pointer transition">orders@acme-const.com</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-[#92adc9] shrink-0 mt-0.5 text-[20px]">language</span>
+                                    <div>
+                                        <p class="text-[#92adc9] text-xs font-medium uppercase">Web Sitesi</p>
+                                        <p class="text-white text-sm hover:text-primary cursor-pointer transition">www.acme-const.com</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-3">
+                                    <span class="material-symbols-outlined text-[#92adc9] shrink-0 mt-0.5 text-[20px]">location_on</span>
+                                    <div>
+                                        <p class="text-[#92adc9] text-xs font-medium uppercase">Merkez Adres</p>
+                                        <p class="text-white text-sm">4821 Industrial Pkwy,<br/>Cleveland, OH 44135</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Associated Contacts -->
+                        <div class="bg-[#233648] rounded-xl p-5 border border-[#344c63] flex flex-col gap-4">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-white font-bold text-sm">Önemli Kişiler</h3>
+                                <button class="text-primary hover:text-blue-400 text-xs font-medium">Tümünü Gör</button>
+                            </div>
+                            <div class="flex flex-col gap-3">
+                                <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-[#344c63]/50 transition cursor-pointer">
+                                    <div class="size-8 rounded-full bg-cover bg-center" data-alt="Portrait of Sarah" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBC3bqVEymQgjDbdobedxXgtm9lVVTq3aVOnzIizSoZNClAFIGL0LpZKGLFdlbIGXimkoabarqGX_u2no9dwwz8DKTpqVX1cse0qIq0NO4evrGdgPtus3G81QCcysCsav1ONdz4XSkagV-6C3PIYwEAWOz0sW_8haOfEVQlcVnSLcmR_UqQj6yI_HbyYJQMe4Ze78FBwlD5dQ3F5IZnJKYL8kraVFB-gIdUQUIO_MjTahcT5akiQj90BoQXrGhjQMD5w7FX0rNM76Z6");'></div>
+                                    <div class="flex-1 min-w-0">
+                                        <p class="text-white text-sm font-medium truncate">Sarah Jenkins</p>
+                                        <p class="text-[#92adc9] text-xs truncate">Satın Alma Müdürü</p>
+                                    </div>
+                                    <span class="material-symbols-outlined text-[#92adc9] text-[18px]">mail</span>
+                                </div>
+                                <div class="flex items-center gap-3 p-2 rounded-lg hover:bg-[#344c63]/50 transition cursor-pointer">
+                                    <div class="size-8 rounded-full bg-cover bg-center" data-alt="Portrait of Mike" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBu7AGa7gObQCmz7nX5iZzuEHr0Q-_lZ95CbZBtdPXaDNfdZZtVu0dGD_4M9Lzqd2GHa0DNF1mOIC3CGm5WPc9ThGZYlGd8OHlMcUUqEMNFOS-bX_tyNwzVZAwxahgi_nO9RVS0NWdXW9MkiwsJ8bv0_p6caPROUvXqAnDIcEids3Pr4nz0GREQca414fF8dVbex3lNhoNg0B4hG9NjGE5z3PYp_Gbh-MUosyIRH2vIz3zoE-4FrVBGaG05rJI7fqT7Pr3bAYZsBMu4");'></div>
+                                    <div class="flex-1 min-w-0">
+                                        <p class="text-white text-sm font-medium truncate">Mike Ross</p>
+                                        <p class="text-[#92adc9] text-xs truncate">Saha Mühendisi</p>
+                                    </div>
+                                    <span class="material-symbols-outlined text-[#92adc9] text-[18px]">mail</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Center Column: Financials & Notes (6 cols) -->
+                    <div class="lg:col-span-6 flex flex-col gap-6">
+                        <!-- Financial History -->
+                        <div class="bg-[#233648] rounded-xl border border-[#344c63] flex flex-col overflow-hidden">
+                            <!-- Tabs -->
+                            <div class="flex border-b border-[#344c63] bg-[#1a2836]">
+                                <button class="flex-1 py-3 text-sm font-medium text-white border-b-2 border-primary bg-[#233648]">Teklifler (4)</button>
+                                <button class="flex-1 py-3 text-sm font-medium text-[#92adc9] hover:text-white transition hover:bg-[#233648]/50">Faturalar (12)</button>
+                                <button class="flex-1 py-3 text-sm font-medium text-[#92adc9] hover:text-white transition hover:bg-[#233648]/50">Siparişler (8)</button>
+                            </div>
+                            <!-- Table -->
+                            <div class="p-0 overflow-x-auto">
+                                <table class="w-full text-left border-collapse">
+                                    <thead>
+                                        <tr class="text-[#92adc9] text-xs border-b border-[#344c63] bg-[#1e2d3d]">
+                                            <th class="px-4 py-3 font-medium">Kimlik</th>
+                                            <th class="px-4 py-3 font-medium">Tarih</th>
+                                            <th class="px-4 py-3 font-medium">Proje</th>
+                                            <th class="px-4 py-3 font-medium text-right">Tutar</th>
+                                            <th class="px-4 py-3 font-medium text-right">Durum</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody class="text-sm">
+                                        <tr class="border-b border-[#344c63] hover:bg-[#2a3f52] transition group">
+                                            <td class="px-4 py-3 text-primary font-medium group-hover:underline cursor-pointer">Q-402</td>
+                                            <td class="px-4 py-3 text-white">Oct 20, 2023</td>
+                                            <td class="px-4 py-3 text-[#92adc9]">Köprü Destek Kirişleri</td>
+                                            <td class="px-4 py-3 text-white text-right font-mono">$12,450.00</td>
+                                            <td class="px-4 py-3 text-right">
+                                                <span class="inline-flex items-center px-2 py-1 rounded bg-amber-500/10 text-amber-500 border border-amber-500/20 text-xs font-medium">Beklemede</span>
+                                            </td>
+                                        </tr>
+                                        <tr class="border-b border-[#344c63] hover:bg-[#2a3f52] transition group">
+                                            <td class="px-4 py-3 text-primary font-medium group-hover:underline cursor-pointer">Q-398</td>
+                                            <td class="px-4 py-3 text-white">Oct 12, 2023</td>
+                                            <td class="px-4 py-3 text-[#92adc9]">Depo Rafları</td>
+                                            <td class="px-4 py-3 text-white text-right font-mono">$4,200.00</td>
+                                            <td class="px-4 py-3 text-right">
+                                                <span class="inline-flex items-center px-2 py-1 rounded bg-green-500/10 text-green-500 border border-green-500/20 text-xs font-medium">Onaylandı</span>
+                                            </td>
+                                        </tr>
+                                        <tr class="border-b border-[#344c63] hover:bg-[#2a3f52] transition group">
+                                            <td class="px-4 py-3 text-primary font-medium group-hover:underline cursor-pointer">Q-395</td>
+                                            <td class="px-4 py-3 text-white">Sep 28, 2023</td>
+                                            <td class="px-4 py-3 text-[#92adc9]">HVAC Kanalları - Faz 2</td>
+                                            <td class="px-4 py-3 text-white text-right font-mono">$8,900.00</td>
+                                            <td class="px-4 py-3 text-right">
+                                                <span class="inline-flex items-center px-2 py-1 rounded bg-slate-500/10 text-slate-400 border border-slate-500/20 text-xs font-medium">Taslak</span>
+                                            </td>
+                                        </tr>
+                                        <tr class="hover:bg-[#2a3f52] transition group">
+                                            <td class="px-4 py-3 text-primary font-medium group-hover:underline cursor-pointer">Q-380</td>
+                                            <td class="px-4 py-3 text-white">Sep 15, 2023</td>
+                                            <td class="px-4 py-3 text-[#92adc9]">Özel Korkuluklar</td>
+                                            <td class="px-4 py-3 text-white text-right font-mono">$3,150.00</td>
+                                            <td class="px-4 py-3 text-right">
+                                                <span class="inline-flex items-center px-2 py-1 rounded bg-red-500/10 text-red-500 border border-red-500/20 text-xs font-medium">Reddedildi</span>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="p-3 border-t border-[#344c63] bg-[#1a2836] text-center">
+                                <button class="text-xs text-[#92adc9] hover:text-white font-medium transition">Tüm Teklifleri Gör</button>
+                            </div>
+                        </div>
+                        <!-- Notes & Specs -->
+                        <div class="bg-[#233648] rounded-xl border border-[#344c63] p-5 flex flex-col gap-4 flex-1">
+                            <div class="flex justify-between items-center">
+                                <h3 class="text-white font-bold text-sm">Proje Özellikleri &amp; Notlar</h3>
+                                <button class="text-[#92adc9] hover:text-white transition">
+                                    <span class="material-symbols-outlined text-[20px]">edit_note</span>
+                                </button>
+                            </div>
+                            <div class="bg-[#111a22] rounded-lg p-4 border border-[#344c63]">
+                                <p class="text-[#92adc9] text-sm leading-relaxed">
+                                    <span class="text-white font-medium block mb-2">Teknik Gereksinimler:</span>
+                                    Müşteri tercih ediyor <span class="text-white">SS304</span> tüm dış bağlantı parçaları için. Teklifte "Cilalı" belirtilmedikçe standart fabrika bitişi kabul edilebilir.
+                                    <br/><br/>
+                                    Teslimat Kısıtlamaları: Şehir merkezi sahasına (Saha B) teslimatlar için asansörlü kapı hizmeti gerektirir. 24 saat önceden Mike Ross ile iletişime geçin.
+                                </p>
+                            </div>
+                            <div class="grid grid-cols-2 gap-3 mt-2">
+                                <div class="flex items-center gap-3 p-3 rounded-lg border border-[#344c63] bg-[#1a2836] hover:bg-[#2a3f52] transition cursor-pointer group">
+                                    <div class="bg-red-500/20 p-2 rounded text-red-400 group-hover:text-red-300">
+                                        <span class="material-symbols-outlined text-[24px]">picture_as_pdf</span>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <p class="text-white text-sm font-medium truncate">Master_Agreement_2023.pdf</p>
+                                        <p class="text-[#92adc9] text-xs">2.4 MB • Oct 1, 2023</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3 p-3 rounded-lg border border-dashed border-[#344c63] bg-transparent hover:bg-[#2a3f52] transition cursor-pointer justify-center text-[#92adc9] hover:text-white hover:border-white/30">
+                                    <span class="material-symbols-outlined text-[20px]">upload_file</span>
+                                    <span class="text-sm font-medium">Dosya Yükle</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right Column: Timeline (3 cols) -->
+                    <div class="lg:col-span-3 flex flex-col h-full">
+                        <div class="bg-[#233648] rounded-xl border border-[#344c63] p-5 h-full flex flex-col">
+                            <div class="flex justify-between items-center mb-6">
+                                <h3 class="text-white font-bold text-sm">Etkinlik Zaman Çizelgesi</h3>
+                                <button class="size-8 flex items-center justify-center rounded-full hover:bg-[#344c63] text-[#92adc9] transition">
+                                    <span class="material-symbols-outlined text-[20px]">filter_list</span>
+                                </button>
+                            </div>
+                            <div class="relative flex-1">
+                                <!-- Vertical Line -->
+                                <div class="absolute left-4 top-2 bottom-2 w-0.5 bg-[#344c63]"></div>
+                                <div class="flex flex-col gap-6 relative">
+                                    <!-- Item 1 -->
+                                    <div class="flex gap-4 group">
+                                        <div class="relative z-10 flex size-8 shrink-0 items-center justify-center rounded-full bg-blue-500 text-white ring-4 ring-[#233648]">
+                                            <span class="material-symbols-outlined text-[16px]">call</span>
+                                        </div>
+                                        <div class="flex flex-col gap-1 pb-2">
+                                            <p class="text-xs text-[#92adc9]">Bugün, 10:23</p>
+                                            <p class="text-sm text-white font-medium">Giden Arama</p>
+                                            <p class="text-sm text-[#92adc9]">Sarah ile Q-402 için özellik değişiklikleri görüşüldü. Güncel teklif gönderildi.</p>
+                                            <div class="flex gap-2 mt-1">
+                                                <button class="text-xs text-primary font-medium hover:underline">Notları Gör</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <!-- Item 2 -->
+                                    <div class="flex gap-4 group">
+                                        <div class="relative z-10 flex size-8 shrink-0 items-center justify-center rounded-full bg-green-500 text-white ring-4 ring-[#233648]">
+                                            <span class="material-symbols-outlined text-[16px]">check_circle</span>
+                                        </div>
+                                        <div class="flex flex-col gap-1 pb-2">
+                                            <p class="text-xs text-[#92adc9]">Oct 24, 2:15 PM</p>
+                                            <p class="text-sm text-white font-medium">Teklif Q-398 Onaylandı</p>
+                                            <p class="text-sm text-[#92adc9]">Mike Ross tarafından e-posta ile onaylandı. Üretime taşındı.</p>
+                                        </div>
+                                    </div>
+                                    <!-- Item 3 -->
+                                    <div class="flex gap-4 group">
+                                        <div class="relative z-10 flex size-8 shrink-0 items-center justify-center rounded-full bg-[#344c63] text-white ring-4 ring-[#233648]">
+                                            <span class="material-symbols-outlined text-[16px]">engineering</span>
+                                        </div>
+                                        <div class="flex flex-col gap-1 pb-2">
+                                            <p class="text-xs text-[#92adc9]">Oct 22, 9:00 AM</p>
+                                            <p class="text-sm text-white font-medium">Saha Ziyareti Tamamlandı</p>
+                                            <p class="text-sm text-[#92adc9]">John D. ölçüm doğrulaması için B Sahasını ziyaret etti.</p>
+                                            <div class="w-full h-24 rounded-lg bg-cover bg-center mt-2 border border-[#344c63]" data-alt="Construction site interior with steel beams" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBbjdbxW3jLFSw4LPR_1LEDdN_o9X9UZp4fGnXt8yFkp9ssDR-cV1IfKwaVEBYkN3sci7lFU2p9-a84cq3Nm2CX9CdawBF-qkiZ3Vs0MyGZKNIMeE1_kYSGr0zi9uTKkH4M4hy0R6d-RI2A2OycEtP4zqoWzwgFM-r2P_FRp6XqvXge5Z_lTUgJpuiiRIXojL1NX6ABK2XsfaBC4bKtzgxQHdUcPYTY-_xX_jYnzF5T7viQMkq6XM-opi87O_dYJ0NtMrfVMm-ro_Vd");'></div>
+                                        </div>
+                                    </div>
+                                    <!-- Item 4 -->
+                                    <div class="flex gap-4 group">
+                                        <div class="relative z-10 flex size-8 shrink-0 items-center justify-center rounded-full bg-[#344c63] text-white ring-4 ring-[#233648]">
+                                            <span class="material-symbols-outlined text-[16px]">mail</span>
+                                        </div>
+                                        <div class="flex flex-col gap-1 pb-2">
+                                            <p class="text-xs text-[#92adc9]">Oct 20, 11:45 AM</p>
+                                            <p class="text-sm text-white font-medium">Teklif Q-402 Gönderildi</p>
+                                            <p class="text-sm text-[#92adc9]">Sarah Jenkins'e gönderildi.</p>
+                                        </div>
+                                    </div>
+                                    <!-- Item 5 -->
+                                    <div class="flex gap-4 group">
+                                        <div class="relative z-10 flex size-8 shrink-0 items-center justify-center rounded-full bg-amber-500 text-white ring-4 ring-[#233648]">
+                                            <span class="material-symbols-outlined text-[16px]">priority_high</span>
+                                        </div>
+                                        <div class="flex flex-col gap-1 pb-2">
+                                            <p class="text-xs text-[#92adc9]">Oct 15, 3:30 PM</p>
+                                            <p class="text-sm text-white font-medium">Fatura #INV-209 Gecikmiş</p>
+                                            <p class="text-sm text-[#92adc9]">Otomatik hatırlatma gönderildi.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="mt-4 w-full py-2 text-sm text-[#92adc9] hover:text-white hover:bg-[#344c63] rounded transition border border-dashed border-[#344c63] hover:border-transparent">
+                                Daha Fazla Geçmiş Yükle
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>

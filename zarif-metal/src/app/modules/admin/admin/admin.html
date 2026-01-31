@@ -1,0 +1,345 @@
+<div class="theme-admin bg-background-light dark:bg-background-dark text-text-main font-display antialiased overflow-hidden flex h-screen w-full">
+    <!-- Side Navigation -->
+    <div class="hidden md:flex flex-col w-64 h-full bg-surface-light dark:bg-surface-dark border-r border-border-color dark:border-gray-800 flex-shrink-0">
+        <div class="flex flex-col h-full p-4">
+            <!-- Brand -->
+            <div class="flex items-center gap-3 px-2 mb-8 mt-2">
+                <div class="bg-primary/10 flex items-center justify-center rounded-lg size-10 text-primary">
+                    <span class="material-symbols-outlined">hexagon</span>
+                </div>
+                <div class="flex flex-col">
+                    <h1 class="text-text-main dark:text-white text-base font-bold leading-tight">ZarifMetal</h1>
+                    <p class="text-text-secondary text-xs font-medium">Yönetici Paneli</p>
+                </div>
+            </div>
+            <!-- Navigation Links -->
+            <nav class="flex flex-col gap-1 flex-1">
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg bg-primary/10 text-primary dark:text-primary-light" href="#">
+                    <span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">dashboard</span>
+                    <span class="text-sm font-semibold">Gösterge Paneli</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-gray-100 dark:hover:bg-gray-800 dark:text-gray-400 transition-colors group" href="#">
+                    <span class="material-symbols-outlined group-hover:text-text-main dark:group-hover:text-white">folder_open</span>
+                    <span class="text-sm font-medium group-hover:text-text-main dark:group-hover:text-white">Projeler</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-gray-100 dark:hover:bg-gray-800 dark:text-gray-400 transition-colors group" href="#">
+                    <span class="material-symbols-outlined group-hover:text-text-main dark:group-hover:text-white">request_quote</span>
+                    <span class="text-sm font-medium group-hover:text-text-main dark:group-hover:text-white">Teklifler</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-gray-100 dark:hover:bg-gray-800 dark:text-gray-400 transition-colors group" href="#">
+                    <span class="material-symbols-outlined group-hover:text-text-main dark:group-hover:text-white">groups</span>
+                    <span class="text-sm font-medium group-hover:text-text-main dark:group-hover:text-white">Müşteriler</span>
+                </a>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-gray-100 dark:hover:bg-gray-800 dark:text-gray-400 transition-colors group" href="#">
+                    <span class="material-symbols-outlined group-hover:text-text-main dark:group-hover:text-white">warehouse</span>
+                    <span class="text-sm font-medium group-hover:text-text-main dark:group-hover:text-white">Envanter</span>
+                </a>
+                <div class="my-2 border-t border-border-color dark:border-gray-800"></div>
+                <a class="flex items-center gap-3 px-3 py-2.5 rounded-lg text-text-secondary hover:bg-gray-100 dark:hover:bg-gray-800 dark:text-gray-400 transition-colors group" href="#">
+                    <span class="material-symbols-outlined group-hover:text-text-main dark:group-hover:text-white">settings</span>
+                    <span class="text-sm font-medium group-hover:text-text-main dark:group-hover:text-white">Ayarlar</span>
+                </a>
+            </nav>
+            <!-- User Profile -->
+            <div class="mt-auto pt-4 border-t border-border-color dark:border-gray-800">
+                <div class="flex items-center gap-3 px-2">
+                    <div class="bg-center bg-no-repeat bg-cover rounded-full size-9 border border-gray-200 dark:border-gray-700" data-alt="User profile picture of manager" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA7-nHzLA9jFJi4xwEIp58TkUodvvAVld4AN_r0tsWVkBSMoiu8qIxXWZQ9hb8XJCDlMFdV-raMqgQf6DmKJCRdgNwcDLuoR3EeYPl1m8G-yCL5Tvjz2Y5xC5KS-m5atE4UNJk7hDfDOH5FdWTS75FcgY4yW_ngYifi0N1-hGsif_DVA4mp2wfoX_VOXloRGK9zwXE1o7X6tmmjbtHgRtHsTytOEc2mi1mAEFuZHNeOYLSeGA8fxr-q-xIZVg2IXjKyO1MfSdx9-09Z");'>
+                    </div>
+                    <div class="flex flex-col">
+                        <p class="text-text-main dark:text-white text-sm font-semibold leading-tight">Alex Morgan</p>
+                        <p class="text-text-secondary text-xs font-normal">Müdür</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Main Content Area -->
+    <div class="flex-1 flex flex-col h-full overflow-hidden">
+        <!-- Header / Page Title -->
+        <header class="flex-shrink-0 bg-surface-light dark:bg-surface-dark border-b border-border-color dark:border-gray-800 px-8 py-5">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 max-w-7xl mx-auto w-full">
+                <div>
+                    <h2 class="text-text-main dark:text-white text-2xl font-bold tracking-tight">Gösterge Paneli Genel Bakış</h2>
+                    <p class="text-text-secondary text-sm mt-1">Tekrar hoş geldiniz, bugün tesiste neler olduğuna bir göz atın.</p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="relative">
+                        <button class="flex items-center gap-2 bg-white dark:bg-gray-800 border border-border-color dark:border-gray-700 rounded-lg px-4 py-2 text-sm font-medium text-text-main dark:text-white hover:bg-gray-50 dark:hover:bg-gray-700 transition-colors shadow-sm">
+                            <span class="material-symbols-outlined text-[20px] text-text-secondary">calendar_today</span>
+                            <span>Bu Ay</span>
+                            <span class="material-symbols-outlined text-[18px] text-text-secondary ml-1">expand_more</span>
+                        </button>
+                    </div>
+                    <button class="bg-primary hover:bg-primary/90 text-white rounded-lg px-4 py-2 text-sm font-semibold transition-colors shadow-sm flex items-center gap-2">
+                        <span class="material-symbols-outlined text-[20px]">add</span>
+                        <span>Yeni Giriş</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+        <!-- Scrollable Content -->
+        <main class="flex-1 overflow-y-auto p-8">
+            <div class="max-w-7xl mx-auto flex flex-col gap-8 pb-10">
+                <!-- Stats Grid -->
+                <section class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-4">
+                    <!-- Stat Card 1 -->
+                    <div class="bg-surface-light dark:bg-surface-dark rounded-xl p-6 border border-border-color dark:border-gray-800 shadow-sm flex flex-col gap-3 group hover:border-primary/30 transition-colors">
+                        <div class="flex items-center justify-between">
+                            <p class="text-text-secondary text-sm font-medium">Aylık Gelir</p>
+                            <span class="material-symbols-outlined text-text-secondary/50 group-hover:text-primary transition-colors">payments</span>
+                        </div>
+                        <div>
+                            <p class="text-text-main dark:text-white text-3xl font-bold tracking-tight">$124,500</p>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="flex items-center justify-center bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 rounded-full px-1.5 py-0.5 text-xs font-bold">
+                                <span class="material-symbols-outlined text-[14px] mr-0.5">trending_up</span>
+                                12%
+                            </span>
+                            <span class="text-text-secondary text-sm">geçen aydan</span>
+                        </div>
+                    </div>
+                    <!-- Stat Card 2 -->
+                    <div class="bg-surface-light dark:bg-surface-dark rounded-xl p-6 border border-border-color dark:border-gray-800 shadow-sm flex flex-col gap-3 group hover:border-primary/30 transition-colors">
+                        <div class="flex items-center justify-between">
+                            <p class="text-text-secondary text-sm font-medium">Aktif Projeler</p>
+                            <span class="material-symbols-outlined text-text-secondary/50 group-hover:text-primary transition-colors">engineering</span>
+                        </div>
+                        <div>
+                            <p class="text-text-main dark:text-white text-3xl font-bold tracking-tight">34</p>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="flex items-center justify-center bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 rounded-full px-1.5 py-0.5 text-xs font-bold">
+                                +2
+                            </span>
+                            <span class="text-text-secondary text-sm">bu hafta yeni</span>
+                        </div>
+                    </div>
+                    <!-- Stat Card 3 -->
+                    <div class="bg-surface-light dark:bg-surface-dark rounded-xl p-6 border border-border-color dark:border-gray-800 shadow-sm flex flex-col gap-3 group hover:border-primary/30 transition-colors">
+                        <div class="flex items-center justify-between">
+                            <p class="text-text-secondary text-sm font-medium">Bekleyen Teklifler</p>
+                            <span class="material-symbols-outlined text-text-secondary/50 group-hover:text-primary transition-colors">pending_actions</span>
+                        </div>
+                        <div>
+                            <p class="text-text-main dark:text-white text-3xl font-bold tracking-tight">8</p>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <span class="flex items-center justify-center bg-orange-100 dark:bg-orange-900/30 text-orange-700 dark:text-orange-400 rounded-full px-1.5 py-0.5 text-xs font-bold">
+                                -1
+                            </span>
+                            <span class="text-text-secondary text-sm">dünden beri</span>
+                        </div>
+                    </div>
+                    <!-- Stat Card 4 -->
+                    <div class="bg-surface-light dark:bg-surface-dark rounded-xl p-6 border border-border-color dark:border-gray-800 shadow-sm flex flex-col gap-3 group hover:border-primary/30 transition-colors">
+                        <div class="flex items-center justify-between">
+                            <p class="text-text-secondary text-sm font-medium">Üretim Yükü</p>
+                            <span class="material-symbols-outlined text-text-secondary/50 group-hover:text-primary transition-colors">precision_manufacturing</span>
+                        </div>
+                        <div>
+                            <p class="text-text-main dark:text-white text-3xl font-bold tracking-tight">82%</p>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <div class="h-1.5 w-16 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
+                                <div class="h-full bg-primary w-[82%] rounded-full"></div>
+                            </div>
+                            <span class="text-text-secondary text-sm">Kararlı kapasite</span>
+                        </div>
+                    </div>
+                </section>
+                <!-- Main Chart & Recent Activity Grid -->
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Chart Section -->
+                    <div class="lg:col-span-2 bg-surface-light dark:bg-surface-dark rounded-xl border border-border-color dark:border-gray-800 shadow-sm p-6">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                            <div>
+                                <h3 class="text-text-main dark:text-white text-lg font-bold">Üretim Hacmi</h3>
+                                <p class="text-text-secondary text-sm">Son 6 ayda ton cinsinden üretim</p>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="flex flex-col items-end">
+                                    <span class="text-2xl font-bold text-text-main dark:text-white">450 <span class="text-sm font-medium text-text-secondary">Ton</span></span>
+                                    <span class="text-xs font-medium text-emerald-600 flex items-center gap-0.5">
+                                        <span class="material-symbols-outlined text-[14px]">arrow_upward</span> %5 büyüme
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Chart Visualization -->
+                        <div class="relative w-full h-64 mt-4">
+                            <!-- Y-axis lines -->
+                            <div class="absolute inset-0 flex flex-col justify-between pointer-events-none">
+                                <div class="border-t border-dashed border-gray-200 dark:border-gray-700 w-full h-0"></div>
+                                <div class="border-t border-dashed border-gray-200 dark:border-gray-700 w-full h-0"></div>
+                                <div class="border-t border-dashed border-gray-200 dark:border-gray-700 w-full h-0"></div>
+                                <div class="border-t border-dashed border-gray-200 dark:border-gray-700 w-full h-0"></div>
+                                <div class="border-t border-gray-200 dark:border-gray-700 w-full h-0"></div>
+                            </div>
+                            <!-- Graph SVG -->
+                            <svg class="absolute inset-0 w-full h-full" preserveaspectratio="none" viewbox="0 0 100 100">
+                                <defs>
+                                    <lineargradient id="chartGradient" x1="0" x2="0" y1="0" y2="1">
+                                        <stop offset="0%" stop-color="#195de6" stop-opacity="0.2"></stop>
+                                        <stop offset="100%" stop-color="#195de6" stop-opacity="0"></stop>
+                                    </lineargradient>
+                                </defs>
+                                <!-- Area fill -->
+                                <path d="M0,100 L0,75 L20,60 L40,65 L60,40 L80,50 L100,20 L100,100 Z" fill="url(#chartGradient)"></path>
+                                <!-- Line stroke -->
+                                <path d="M0,75 L20,60 L40,65 L60,40 L80,50 L100,20" fill="none" stroke="#195de6" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" vector-effect="non-scaling-stroke"></path>
+                                <!-- Data points -->
+                                <circle cx="20" cy="60" fill="#ffffff" r="3" stroke="#195de6" stroke-width="2" vector-effect="non-scaling-stroke"></circle>
+                                <circle cx="40" cy="65" fill="#ffffff" r="3" stroke="#195de6" stroke-width="2" vector-effect="non-scaling-stroke"></circle>
+                                <circle cx="60" cy="40" fill="#ffffff" r="3" stroke="#195de6" stroke-width="2" vector-effect="non-scaling-stroke"></circle>
+                                <circle cx="80" cy="50" fill="#ffffff" r="3" stroke="#195de6" stroke-width="2" vector-effect="non-scaling-stroke"></circle>
+                                <circle cx="100" cy="20" fill="#ffffff" r="3" stroke="#195de6" stroke-width="2" vector-effect="non-scaling-stroke"></circle>
+                            </svg>
+                        </div>
+                        <!-- X-axis Labels -->
+                        <div class="flex justify-between mt-4 text-xs font-medium text-text-secondary px-2">
+                            <span>Oca</span>
+                            <span>Şub</span>
+                            <span>Mar</span>
+                            <span>Nis</span>
+                            <span>May</span>
+                            <span>Haz</span>
+                        </div>
+                    </div>
+                    <!-- Quick Actions Panel -->
+                    <div class="flex flex-col gap-6">
+                        <!-- Actions Grid -->
+                        <div class="bg-surface-light dark:bg-surface-dark rounded-xl border border-border-color dark:border-gray-800 shadow-sm p-6">
+                            <h3 class="text-text-main dark:text-white text-lg font-bold mb-4">Hızlı İşlemler</h3>
+                            <div class="grid grid-cols-2 gap-3">
+                                <button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-background-light dark:bg-gray-800 hover:bg-primary/5 hover:border-primary/30 border border-transparent transition-all group">
+                                    <span class="material-symbols-outlined text-primary text-3xl group-hover:scale-110 transition-transform">post_add</span>
+                                    <span class="text-sm font-semibold text-text-main dark:text-gray-200">Yeni Teklif</span>
+                                </button>
+                                <button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-background-light dark:bg-gray-800 hover:bg-primary/5 hover:border-primary/30 border border-transparent transition-all group">
+                                    <span class="material-symbols-outlined text-indigo-500 text-3xl group-hover:scale-110 transition-transform">person_add</span>
+                                    <span class="text-sm font-semibold text-text-main dark:text-gray-200">Müşteri Ekle</span>
+                                </button>
+                                <button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-background-light dark:bg-gray-800 hover:bg-primary/5 hover:border-primary/30 border border-transparent transition-all group">
+                                    <span class="material-symbols-outlined text-orange-500 text-3xl group-hover:scale-110 transition-transform">inventory_2</span>
+                                    <span class="text-sm font-semibold text-text-main dark:text-gray-200">Stok Girişi</span>
+                                </button>
+                                <button class="flex flex-col items-center justify-center gap-2 p-4 rounded-lg bg-background-light dark:bg-gray-800 hover:bg-primary/5 hover:border-primary/30 border border-transparent transition-all group">
+                                    <span class="material-symbols-outlined text-emerald-500 text-3xl group-hover:scale-110 transition-transform">receipt_long</span>
+                                    <span class="text-sm font-semibold text-text-main dark:text-gray-200">Fatura</span>
+                                </button>
+                            </div>
+                        </div>
+                        <!-- Recent Activity / Notifications Mini-List -->
+                        <div class="bg-surface-light dark:bg-surface-dark rounded-xl border border-border-color dark:border-gray-800 shadow-sm p-6 flex-1">
+                            <div class="flex items-center justify-between mb-4">
+                                <h3 class="text-text-main dark:text-white text-lg font-bold">Son Güncellemeler</h3>
+                                <button class="text-primary text-xs font-semibold hover:underline">Tümünü Gör</button>
+                            </div>
+                            <div class="flex flex-col gap-4">
+                                <div class="flex gap-3 items-start">
+                                    <div class="w-2 h-2 rounded-full bg-primary mt-1.5 flex-shrink-0"></div>
+                                    <div>
+                                        <p class="text-sm text-text-main dark:text-gray-200 font-medium leading-tight">Sipariş #402 'Kesim' aşamasına geçti</p>
+                                        <p class="text-xs text-text-secondary mt-1">10 dakika önce • Üretim</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-3 items-start">
+                                    <div class="w-2 h-2 rounded-full bg-emerald-500 mt-1.5 flex-shrink-0"></div>
+                                    <div>
+                                        <p class="text-sm text-text-main dark:text-gray-200 font-medium leading-tight">Teklif #Q-1024 Onaylandı</p>
+                                        <p class="text-xs text-text-secondary mt-1">1 saat önce • Satış</p>
+                                    </div>
+                                </div>
+                                <div class="flex gap-3 items-start">
+                                    <div class="w-2 h-2 rounded-full bg-orange-400 mt-1.5 flex-shrink-0"></div>
+                                    <div>
+                                        <p class="text-sm text-text-main dark:text-gray-200 font-medium leading-tight">Düşük Stok: Çelik Levha 4mm</p>
+                                        <p class="text-xs text-text-secondary mt-1">2 saat önce • Envanter</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Recent Projects Table Section -->
+                <div class="bg-surface-light dark:bg-surface-dark rounded-xl border border-border-color dark:border-gray-800 shadow-sm overflow-hidden">
+                    <div class="px-6 py-4 border-b border-border-color dark:border-gray-800 flex items-center justify-between">
+                        <h3 class="text-text-main dark:text-white text-lg font-bold">Aktif Proje Durumu</h3>
+                        <div class="flex gap-2">
+                            <button class="p-1.5 hover:bg-gray-100 dark:hover:bg-gray-800 rounded text-text-secondary transition-colors">
+                                <span class="material-symbols-outlined text-[20px]">filter_list</span>
+                            </button>
+                            <button class="p-1.5 hover:bg-gray-100 dark:hover:bg-gray-800 rounded text-text-secondary transition-colors">
+                                <span class="material-symbols-outlined text-[20px]">more_horiz</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm text-text-secondary">
+                            <thead class="bg-background-light dark:bg-gray-800/50 text-xs uppercase font-semibold text-text-main dark:text-white">
+                                <tr>
+                                    <th class="px-6 py-3">Proje Adı</th>
+                                    <th class="px-6 py-3">Müşteri</th>
+                                    <th class="px-6 py-3">Son Teslim Tarihi</th>
+                                    <th class="px-6 py-3">Durum</th>
+                                    <th class="px-6 py-3">İlerleme</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-border-color dark:divide-gray-800">
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-text-main dark:text-white">Yapısal Kirişler Faz 2</td>
+                                    <td class="px-6 py-4">BuildCorp Inc.</td>
+                                    <td class="px-6 py-4">Oct 24, 2023</td>
+                                    <td class="px-6 py-4">
+                                        <span class="inline-flex items-center gap-1.5 rounded-full bg-blue-50 dark:bg-blue-900/20 px-2 py-1 text-xs font-semibold text-blue-700 dark:text-blue-300">
+                                            <span class="w-1.5 h-1.5 rounded-full bg-blue-500"></span> Üretim
+                                        </span>
+                                    </td>
+                                    <td class="px-6 py-4 align-middle">
+                                        <div class="w-24 bg-gray-200 dark:bg-gray-700 rounded-full h-1.5 mt-1">
+                                            <div class="bg-blue-600 h-1.5 rounded-full" style="width: 65%"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-text-main dark:text-white">Özel Korkuluklar - Parti 4</td>
+                                    <td class="px-6 py-4">Modern Homes Ltd</td>
+                                    <td class="px-6 py-4">Oct 28, 2023</td>
+                                    <td class="px-6 py-4">
+                                        <span class="inline-flex items-center gap-1.5 rounded-full bg-orange-50 dark:bg-orange-900/20 px-2 py-1 text-xs font-semibold text-orange-700 dark:text-orange-300">
+                                            <span class="w-1.5 h-1.5 rounded-full bg-orange-500"></span> Kaynak
+                                        </span>
+                                    </td>
+                                    <td class="px-6 py-4 align-middle">
+                                        <div class="w-24 bg-gray-200 dark:bg-gray-700 rounded-full h-1.5 mt-1">
+                                            <div class="bg-orange-500 h-1.5 rounded-full" style="width: 45%"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 dark:hover:bg-gray-800/50 transition-colors">
+                                    <td class="px-6 py-4 font-medium text-text-main dark:text-white">Endüstriyel Tank Serisi X</td>
+                                    <td class="px-6 py-4">ChemFlow Systems</td>
+                                    <td class="px-6 py-4">Nov 02, 2023</td>
+                                    <td class="px-6 py-4">
+                                        <span class="inline-flex items-center gap-1.5 rounded-full bg-purple-50 dark:bg-purple-900/20 px-2 py-1 text-xs font-semibold text-purple-700 dark:text-purple-300">
+                                            <span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span> Bitirme
+                                        </span>
+                                    </td>
+                                    <td class="px-6 py-4 align-middle">
+                                        <div class="w-24 bg-gray-200 dark:bg-gray-700 rounded-full h-1.5 mt-1">
+                                            <div class="bg-purple-500 h-1.5 rounded-full" style="width: 90%"></div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <div class="p-4 border-t border-border-color dark:border-gray-800 bg-gray-50 dark:bg-gray-800/30 flex justify-center">
+                        <button class="text-sm text-text-secondary font-medium hover:text-primary transition-colors">Tüm Projeleri Gör</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</div>

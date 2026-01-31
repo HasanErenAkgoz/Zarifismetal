@@ -1,0 +1,373 @@
+<div class="theme-inventory font-display antialiased overflow-hidden bg-background-light dark:bg-background-dark text-slate-900 dark:text-white flex h-screen w-full">
+    <!-- Sidebar Navigation -->
+    <aside class="hidden w-64 flex-col border-r border-border-dark bg-background-dark lg:flex">
+        <div class="flex h-16 items-center gap-3 px-6 border-b border-border-dark">
+            <div class="size-8 rounded bg-primary flex items-center justify-center text-white font-bold text-lg">Z</div>
+            <div class="flex flex-col">
+                <h1 class="text-white text-base font-bold leading-none">ZarifMetal</h1>
+                <p class="text-slate-400 text-xs font-medium mt-1">Yönetici Portalı</p>
+            </div>
+        </div>
+        <div class="flex flex-1 flex-col justify-between overflow-y-auto p-4">
+            <nav class="flex flex-col gap-2">
+                <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-400 hover:bg-surface-dark hover:text-white transition-colors" href="#">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    <span class="text-sm font-medium">Gösterge Paneli</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg bg-primary/10 px-3 py-2 text-primary transition-colors" href="#">
+                    <span class="material-symbols-outlined fill-1">inventory_2</span>
+                    <span class="text-sm font-medium">Envanter</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-400 hover:bg-surface-dark hover:text-white transition-colors" href="#">
+                    <span class="material-symbols-outlined">shopping_cart</span>
+                    <span class="text-sm font-medium">Siparişler</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-400 hover:bg-surface-dark hover:text-white transition-colors" href="#">
+                    <span class="material-symbols-outlined">local_shipping</span>
+                    <span class="text-sm font-medium">Tedarikçiler</span>
+                </a>
+                <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-400 hover:bg-surface-dark hover:text-white transition-colors" href="#">
+                    <span class="material-symbols-outlined">bar_chart</span>
+                    <span class="text-sm font-medium">Raporlar</span>
+                </a>
+            </nav>
+            <nav class="flex flex-col gap-2 border-t border-border-dark pt-4">
+                <a class="flex items-center gap-3 rounded-lg px-3 py-2 text-slate-400 hover:bg-surface-dark hover:text-white transition-colors" href="#">
+                    <span class="material-symbols-outlined">settings</span>
+                    <span class="text-sm font-medium">Ayarlar</span>
+                </a>
+                <div class="flex items-center gap-3 px-3 py-2 mt-2">
+                    <div class="h-8 w-8 rounded-full bg-cover bg-center" data-alt="Profile picture of the current user" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDoCT1QyYY6B5FRJBen1eXQ4VXd5vb4Odgk188RaqbHwQ4gMPMF27hAUv-PhvN1CibOr_5DXhCS17Bdwc3YCIF2EAlEmHeG7ZT6HA9SvGJ93p38aIB5mKYIO3CyKkMFaUGYjYhPIKxxqTKKHQpajVe4arfZRl6Mot6IGllJXu7XDjqb9k4HIWHtC0tO5-qq8MopnjME-68l45IvDIcxSUohbB_xivgYzBPXXsOeMp-RA5i7Jhp7k6IneaD8wJiOe46gj6YO14WGBX5k');"></div>
+                    <div class="flex flex-col">
+                        <p class="text-sm font-medium text-white">Alex Zarif</p>
+                        <p class="text-xs text-slate-400">Müdür</p>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </aside>
+    <!-- Main Content -->
+    <main class="flex flex-1 flex-col overflow-hidden bg-background-light dark:bg-background-dark relative">
+        <!-- Mobile Header (Visible only on small screens) -->
+        <header class="flex h-16 items-center justify-between border-b border-border-dark bg-background-dark px-4 lg:hidden">
+            <div class="flex items-center gap-3">
+                <button class="text-slate-400 hover:text-white">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+                <span class="font-bold text-white">ZarifMetal</span>
+            </div>
+            <div class="size-8 rounded-full bg-surface-dark"></div>
+        </header>
+        <!-- Scrollable Page Content -->
+        <div class="flex-1 overflow-y-auto p-4 lg:p-8">
+            <div class="mx-auto max-w-7xl flex flex-col gap-6">
+                <!-- Breadcrumbs -->
+                <div class="flex items-center gap-2 text-sm text-slate-400">
+                    <a class="hover:text-primary transition-colors" href="#">Anasayfa</a>
+                    <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+                    <span class="text-white font-medium">Envanter</span>
+                </div>
+                <!-- Page Heading -->
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                    <div>
+                        <h2 class="text-3xl font-black tracking-tight text-white sm:text-4xl">Envanter Yönetimi</h2>
+                        <p class="mt-1 text-slate-400">Hammaddeleri, stok seviyelerini ve tedarikçi bilgilerini takip edin.</p>
+                    </div>
+                    <button class="inline-flex items-center justify-center gap-2 rounded-lg bg-primary px-5 py-2.5 text-sm font-bold text-white transition-colors hover:bg-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 focus:ring-offset-[#101922]">
+                        <span class="material-symbols-outlined">add</span>
+                        Yeni Stok Ekle
+                    </button>
+                </div>
+                <!-- Stats Row -->
+                <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                    <div class="rounded-xl border border-border-dark bg-surface-dark p-6 shadow-sm">
+                        <div class="flex items-center justify-between">
+                            <p class="text-sm font-medium text-slate-400">Toplam Envanter Değeri</p>
+                            <span class="material-symbols-outlined text-green-500">trending_up</span>
+                        </div>
+                        <p class="mt-2 text-3xl font-bold text-white tracking-tight">$1,240,500</p>
+                        <p class="mt-1 text-sm text-green-500 font-medium">+2.5% <span class="text-slate-500 font-normal">geçen aydan</span></p>
+                    </div>
+                    <div class="rounded-xl border border-border-dark bg-surface-dark p-6 shadow-sm">
+                        <div class="flex items-center justify-between">
+                            <p class="text-sm font-medium text-slate-400">Düşük Stoklu Ürünler</p>
+                            <span class="material-symbols-outlined text-amber-500">warning</span>
+                        </div>
+                        <p class="mt-2 text-3xl font-bold text-white tracking-tight">3 Ürün</p>
+                        <div class="mt-1 flex items-center gap-2">
+                            <span class="inline-block size-2 rounded-full bg-amber-500 animate-pulse"></span>
+                            <span class="text-sm text-slate-400">Dikkat gerektiriyor</span>
+                        </div>
+                    </div>
+                    <div class="rounded-xl border border-border-dark bg-surface-dark p-6 shadow-sm">
+                        <div class="flex items-center justify-between">
+                            <p class="text-sm font-medium text-slate-400">Aktif Tedarikçiler</p>
+                            <span class="material-symbols-outlined text-primary">groups</span>
+                        </div>
+                        <p class="mt-2 text-3xl font-bold text-white tracking-tight">12</p>
+                        <p class="mt-1 text-sm text-slate-500">Küresel tedarik ağı</p>
+                    </div>
+                </div>
+                <!-- Filter and Search Bar -->
+                <div class="flex flex-col gap-4 sm:flex-row sm:items-center">
+                    <div class="relative flex-1">
+                        <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+                            <span class="material-symbols-outlined text-slate-400">search</span>
+                        </div>
+                        <input class="block w-full rounded-lg border-none bg-surface-dark py-3 pl-10 pr-4 text-sm text-white placeholder-slate-400 ring-1 ring-inset ring-border-dark focus:ring-2 focus:ring-inset focus:ring-primary sm:text-sm sm:leading-6" placeholder="Malzeme adı, SKU veya tedarikçiye göre ara..." type="text"/>
+                    </div>
+                    <div class="flex gap-3">
+                        <button class="inline-flex items-center gap-2 rounded-lg border border-border-dark bg-surface-dark px-4 py-3 text-sm font-medium text-slate-300 hover:bg-[#253646] hover:text-white focus:outline-none">
+                            <span class="material-symbols-outlined text-[20px]">filter_list</span>
+                            Filtrele
+                        </button>
+                        <button class="inline-flex items-center gap-2 rounded-lg border border-border-dark bg-surface-dark px-4 py-3 text-sm font-medium text-slate-300 hover:bg-[#253646] hover:text-white focus:outline-none">
+                            <span class="material-symbols-outlined text-[20px]">download</span>
+                            Dışa Aktar
+                        </button>
+                    </div>
+                </div>
+                <!-- Inventory Table -->
+                <div class="overflow-hidden rounded-xl border border-border-dark bg-surface-dark shadow-sm">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left text-sm text-slate-400">
+                            <thead class="bg-[#15202b] text-xs uppercase font-semibold text-slate-300">
+                                <tr>
+                                    <th class="px-6 py-4" scope="col">Malzeme Adı / SKU</th>
+                                    <th class="px-6 py-4" scope="col">Kategori</th>
+                                    <th class="px-6 py-4" scope="col">Stok Seviyesi</th>
+                                    <th class="px-6 py-4" scope="col">Birim Maliyet</th>
+                                    <th class="px-6 py-4" scope="col">Tedarikçi</th>
+                                    <th class="px-6 py-4" scope="col">Durum</th>
+                                    <th class="px-6 py-4 text-right" scope="col">İşlemler</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-border-dark">
+                                <!-- Row 1 -->
+                                <tr class="group hover:bg-[#233342] transition-colors">
+                                    <td class="px-6 py-4">
+                                        <div class="flex items-center gap-3">
+                                            <div class="size-10 flex-shrink-0 overflow-hidden rounded-md bg-white/5">
+                                                <img class="h-full w-full object-cover opacity-80" data-alt="Close up of stacked stainless steel sheets" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCODZJDziBGPb-mel-hRB7j3f6dHc7R5IhiqELqLJMeYISzUKu46rwAbQuqPWgqZO3e6JGPF0uZBIqtzij4gUab3y8NHknW00McB9uclzjoYvoG9oXdq51YdsF2qgcK3AD5p1WReh1pPXU18TakVBz-v3tFx7ruE4pDJ0kqADULtFiFoNFjg8IcBd8lv9V5gC0dmh9qJZSvWL9c-8Ivi9MLWubZUxPU5nDGK-DyuNyJz_0wrz6nQaXO8G0adYo_jpvYvZB2UcitcUMQ"/>
+                                            </div>
+                                            <div>
+                                                <div class="font-medium text-white">304 Paslanmaz Çelik Sac</div>
+                                                <div class="text-xs text-slate-500">SKU: SS-304-SH</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4">Paslanmaz Çelik</td>
+                                    <td class="px-6 py-4">
+                                        <div class="w-full max-w-[140px]">
+                                            <div class="flex justify-between text-xs mb-1">
+                                                <span class="text-white">45 Adet</span>
+                                                <span class="text-slate-500">Hedef: 200</span>
+                                            </div>
+                                            <div class="h-1.5 w-full rounded-full bg-slate-700">
+                                                <div class="h-1.5 rounded-full bg-amber-500" style="width: 22%"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 text-white font-medium tabular-nums">$120.00</td>
+                                    <td class="px-6 py-4 text-primary hover:underline cursor-pointer">Global Metals Corp</td>
+                                    <td class="px-6 py-4">
+                                        <span class="inline-flex items-center gap-1.5 rounded-full bg-amber-500/10 px-2.5 py-0.5 text-xs font-medium text-amber-500 border border-amber-500/20">
+                                            <span class="size-1.5 rounded-full bg-amber-500"></span>
+                                            Düşük Stok
+                                        </span>
+                                    </td>
+                                    <td class="px-6 py-4 text-right">
+                                        <button class="text-slate-400 hover:text-white transition-colors">
+                                            <span class="material-symbols-outlined">more_vert</span>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <!-- Row 2 -->
+                                <tr class="group hover:bg-[#233342] transition-colors">
+                                    <td class="px-6 py-4">
+                                        <div class="flex items-center gap-3">
+                                            <div class="size-10 flex-shrink-0 overflow-hidden rounded-md bg-white/5">
+                                                <img class="h-full w-full object-cover opacity-80" data-alt="Industrial iron rods stacked in a warehouse" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhgk1mLT8DpmSmXwr22cYORxNsHJEp3OW5q0CmS4sMID1uaceSBpRigH8VaG2zs3Hnt6XgJU7CT287mezrekSjcnvEMDcTMIiOz9GCj7394GDlE5-nasXWO9gACQROetTo29d01-gb9BUQ6Id-fFG26rpnwK2sdF8V3v7bXhj-f74-BNuU4WyWY-h9ZzE4jU9Pr8rH71jHxsoearJQdW1Xea6YhKfNzsWTONNTsww9Lix5wPQ028xcfcTP1VDSQ8wYRTLUgnvxSR7m"/>
+                                            </div>
+                                            <div>
+                                                <div class="font-medium text-white">Demir Çubuklar 12mm</div>
+                                                <div class="text-xs text-slate-500">SKU: IR-12-RD</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4">Demir</td>
+                                    <td class="px-6 py-4">
+                                        <div class="w-full max-w-[140px]">
+                                            <div class="flex justify-between text-xs mb-1">
+                                                <span class="text-white">520 Adet</span>
+                                                <span class="text-slate-500">Hedef: 600</span>
+                                            </div>
+                                            <div class="h-1.5 w-full rounded-full bg-slate-700">
+                                                <div class="h-1.5 rounded-full bg-green-500" style="width: 85%"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 text-white font-medium tabular-nums">$14.50</td>
+                                    <td class="px-6 py-4 text-primary hover:underline cursor-pointer">Ferro Supplies Ltd</td>
+                                    <td class="px-6 py-4">
+                                        <span class="inline-flex items-center gap-1.5 rounded-full bg-green-500/10 px-2.5 py-0.5 text-xs font-medium text-green-500 border border-green-500/20">
+                                            <span class="size-1.5 rounded-full bg-green-500"></span>
+                                            Stokta
+                                        </span>
+                                    </td>
+                                    <td class="px-6 py-4 text-right">
+                                        <button class="text-slate-400 hover:text-white transition-colors">
+                                            <span class="material-symbols-outlined">more_vert</span>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <!-- Row 3 -->
+                                <tr class="group hover:bg-[#233342] transition-colors">
+                                    <td class="px-6 py-4">
+                                        <div class="flex items-center gap-3">
+                                            <div class="size-10 flex-shrink-0 overflow-hidden rounded-md bg-white/5">
+                                                <div class="h-full w-full bg-gradient-to-br from-slate-700 to-slate-600 flex items-center justify-center text-xs font-bold text-white/50" data-alt="Abstract gradient placeholder for missing image">AL</div>
+                                            </div>
+                                            <div>
+                                                <div class="font-medium text-white">Alüminyum Boru 50mm</div>
+                                                <div class="text-xs text-slate-500">SKU: AL-50-TB</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4">Alüminyum</td>
+                                    <td class="px-6 py-4">
+                                        <div class="w-full max-w-[140px]">
+                                            <div class="flex justify-between text-xs mb-1">
+                                                <span class="text-white">12 Adet</span>
+                                                <span class="text-slate-500">Hedef: 100</span>
+                                            </div>
+                                            <div class="h-1.5 w-full rounded-full bg-slate-700">
+                                                <div class="h-1.5 rounded-full bg-red-500" style="width: 12%"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 text-white font-medium tabular-nums">$32.00</td>
+                                    <td class="px-6 py-4 text-primary hover:underline cursor-pointer">AluTech Industries</td>
+                                    <td class="px-6 py-4">
+                                        <span class="inline-flex items-center gap-1.5 rounded-full bg-red-500/10 px-2.5 py-0.5 text-xs font-medium text-red-500 border border-red-500/20">
+                                            <span class="size-1.5 rounded-full bg-red-500"></span>
+                                            Kritik
+                                        </span>
+                                    </td>
+                                    <td class="px-6 py-4 text-right">
+                                        <button class="text-slate-400 hover:text-white transition-colors">
+                                            <span class="material-symbols-outlined">more_vert</span>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <!-- Row 4 -->
+                                <tr class="group hover:bg-[#233342] transition-colors">
+                                    <td class="px-6 py-4">
+                                        <div class="flex items-center gap-3">
+                                            <div class="size-10 flex-shrink-0 overflow-hidden rounded-md bg-white/5">
+                                                <img class="h-full w-full object-cover opacity-80" data-alt="Copper coils shining in light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0JPv-o169CB31efAEdYgLsdIASyTN2tcYRs5evOp9Y75yR3f6Y66aYuvEesIKh_1GQf5Pe94BIoNrAJLPPPlaDPfDQXojTNbg3iDTUryaJoOuF88h1NwfTeN13O95qDr-yaVNj66gzYbDgeUfQKklnY35nSLLNUbxJnBGOl4pAZpn5SMvjICTo8GJrXzkY-fzuBRGZpMhqUOIsaNaiafwYAxqNn9aw5GspD93E--A3_P1cQfsxWTvwYkY2PpEtWuU2SEKjhRO9Nni"/>
+                                            </div>
+                                            <div>
+                                                <div class="font-medium text-white">Bakır Tel 2mm</div>
+                                                <div class="text-xs text-slate-500">SKU: CU-02-WR</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4">Bakır</td>
+                                    <td class="px-6 py-4">
+                                        <div class="w-full max-w-[140px]">
+                                            <div class="flex justify-between text-xs mb-1">
+                                                <span class="text-white">1,200m</span>
+                                                <span class="text-slate-500">Hedef: 2.000m</span>
+                                            </div>
+                                            <div class="h-1.5 w-full rounded-full bg-slate-700">
+                                                <div class="h-1.5 rounded-full bg-green-500" style="width: 60%"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 text-white font-medium tabular-nums">$4.80/m</td>
+                                    <td class="px-6 py-4 text-primary hover:underline cursor-pointer">WireWorld Inc.</td>
+                                    <td class="px-6 py-4">
+                                        <span class="inline-flex items-center gap-1.5 rounded-full bg-green-500/10 px-2.5 py-0.5 text-xs font-medium text-green-500 border border-green-500/20">
+                                            <span class="size-1.5 rounded-full bg-green-500"></span>
+                                            Stokta
+                                        </span>
+                                    </td>
+                                    <td class="px-6 py-4 text-right">
+                                        <button class="text-slate-400 hover:text-white transition-colors">
+                                            <span class="material-symbols-outlined">more_vert</span>
+                                        </button>
+                                    </td>
+                                </tr>
+                                <!-- Row 5 -->
+                                <tr class="group hover:bg-[#233342] transition-colors">
+                                    <td class="px-6 py-4">
+                                        <div class="flex items-center gap-3">
+                                            <div class="size-10 flex-shrink-0 overflow-hidden rounded-md bg-white/5">
+                                                <div class="h-full w-full bg-gradient-to-tr from-zinc-700 to-zinc-500 flex items-center justify-center text-xs font-bold text-white/50" data-alt="Abstract gradient representing galvanized steel">GS</div>
+                                            </div>
+                                            <div>
+                                                <div class="font-medium text-white">Galvanizli Çelik Levha</div>
+                                                <div class="text-xs text-slate-500">SKU: GS-PL-20</div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4">Çelik</td>
+                                    <td class="px-6 py-4">
+                                        <div class="w-full max-w-[140px]">
+                                            <div class="flex justify-between text-xs mb-1">
+                                                <span class="text-white">35 Adet</span>
+                                                <span class="text-slate-500">Hedef: 150</span>
+                                            </div>
+                                            <div class="h-1.5 w-full rounded-full bg-slate-700">
+                                                <div class="h-1.5 rounded-full bg-amber-500" style="width: 23%"></div>
+                                            </div>
+                                        </div>
+                                    </td>
+                                    <td class="px-6 py-4 text-white font-medium tabular-nums">$85.00</td>
+                                    <td class="px-6 py-4 text-primary hover:underline cursor-pointer">Global Metals Corp</td>
+                                    <td class="px-6 py-4">
+                                        <span class="inline-flex items-center gap-1.5 rounded-full bg-amber-500/10 px-2.5 py-0.5 text-xs font-medium text-amber-500 border border-amber-500/20">
+                                            <span class="size-1.5 rounded-full bg-amber-500"></span>
+                                            Düşük Stok
+                                        </span>
+                                    </td>
+                                    <td class="px-6 py-4 text-right">
+                                        <button class="text-slate-400 hover:text-white transition-colors">
+                                            <span class="material-symbols-outlined">more_vert</span>
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    <!-- Pagination -->
+                    <div class="flex items-center justify-between border-t border-border-dark px-6 py-4">
+                        <p class="text-sm text-slate-400">Gösteriliyor <span class="font-medium text-white">1</span> ile <span class="font-medium text-white">5</span> / <span class="font-medium text-white">348</span> sonuç</p>
+                        <div class="flex gap-2">
+                            <button class="flex items-center justify-center rounded-lg border border-border-dark px-3 py-1.5 text-sm font-medium text-slate-300 hover:bg-[#253646] hover:text-white disabled:opacity-50">
+                                <span class="material-symbols-outlined text-[18px] mr-1">chevron_left</span>
+                                Önceki
+                            </button>
+                            <button class="flex items-center justify-center rounded-lg border border-border-dark px-3 py-1.5 text-sm font-medium text-slate-300 hover:bg-[#253646] hover:text-white">
+                                Sonraki
+                                <span class="material-symbols-outlined text-[18px] ml-1">chevron_right</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Notification Banner (example context of action required) -->
+                <div class="rounded-lg border border-amber-500/30 bg-amber-500/10 p-4">
+                    <div class="flex items-start gap-3">
+                        <span class="material-symbols-outlined text-amber-500 mt-0.5">warning</span>
+                        <div class="flex-1">
+                            <h3 class="text-sm font-medium text-amber-500">Yeniden Stoklama Tavsiyesi</h3>
+                            <p class="mt-1 text-sm text-amber-200/70">Demir Çubuklar (SKU-992) toplam stoğun %5'ini oluşturuyor ancak hızlı tükeniyor. Bu hafta Ferro Supplies Ltd'den yeniden sipariş vermeyi düşünün.</p>
+                        </div>
+                        <button class="text-amber-500 hover:text-amber-400 font-medium text-sm">İncele</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
